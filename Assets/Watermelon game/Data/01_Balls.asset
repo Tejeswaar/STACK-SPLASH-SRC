@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6839406266e406842b670a7bf1f34edc, type: 3}
+  m_Name: 01_Balls
+  m_EditorClassIdentifier: 
+  name: Balls
+  price: 1999
+  objectPrefabs:
+  - {fileID: 3613253887047815656, guid: e41097b5ad3c45b4cba5b40673520278, type: 3}
+  - {fileID: 3613253887047815656, guid: 50b76e385bff50544a3259077c405058, type: 3}
+  - {fileID: 3613253887047815656, guid: d7d3b69b9963ec84a9715b1d7037d6c5, type: 3}
+  - {fileID: 3613253887047815656, guid: b179382ddc1372943bbe3a696b4df27d, type: 3}
+  - {fileID: 3613253887047815656, guid: 184f6845f4c705d41a86b4ed90473640, type: 3}
+  - {fileID: 3613253887047815656, guid: 970ac3d4a93348541b4abcb9f18c3152, type: 3}
+  - {fileID: 3613253887047815656, guid: 82a95150d76a7df4392fda657006e6ea, type: 3}
+  - {fileID: 3613253887047815656, guid: 312925c193f57274d98938593c4ce459, type: 3}
+  - {fileID: 3613253887047815656, guid: 26d7ce085eada0242a278291c59cdabd, type: 3}
+  spawnablePrefabs:
+  - {fileID: 3613253887047815656, guid: e41097b5ad3c45b4cba5b40673520278, type: 3}
+  - {fileID: 3613253887047815656, guid: 50b76e385bff50544a3259077c405058, type: 3}
+  - {fileID: 3613253887047815656, guid: d7d3b69b9963ec84a9715b1d7037d6c5, type: 3}
+  - {fileID: 3613253887047815656, guid: b179382ddc1372943bbe3a696b4df27d, type: 3}

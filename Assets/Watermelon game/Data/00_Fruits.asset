@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6839406266e406842b670a7bf1f34edc, type: 3}
+  m_Name: 00_Fruits
+  m_EditorClassIdentifier: 
+  name: Fruits
+  objectPrefabs:
+  - {fileID: 8542884000243557570, guid: 771e590072c72c349b58b2f7b4caf189, type: 3}
+  - {fileID: 8542884000243557570, guid: 686df08e37723a344912d75cd02db511, type: 3}
+  - {fileID: 8542884000243557570, guid: bc1aab711271c8d428d34beba22acb8b, type: 3}
+  - {fileID: 8542884000243557570, guid: 37298b04a48f1784d9891dcc66ec2ef2, type: 3}
+  - {fileID: 8542884000243557570, guid: 2df35946e10785940a163d8da9ea4054, type: 3}
+  - {fileID: 8542884000243557570, guid: 28f1522807d9a1d4aa7738b08e278c7c, type: 3}
+  - {fileID: 8542884000243557570, guid: ec55256e94384b942b599e60109775c6, type: 3}
+  - {fileID: 8542884000243557570, guid: 38ddfdcdf02ce6b47b7b1eed2b6f412f, type: 3}
+  - {fileID: 8542884000243557570, guid: cdf0b9433930aed4394b8908816d9932, type: 3}
+  spawnablePrefabs:
+  - {fileID: 8542884000243557570, guid: 771e590072c72c349b58b2f7b4caf189, type: 3}
+  - {fileID: 8542884000243557570, guid: 686df08e37723a344912d75cd02db511, type: 3}
+  - {fileID: 8542884000243557570, guid: bc1aab711271c8d428d34beba22acb8b, type: 3}
+  - {fileID: 8542884000243557570, guid: 37298b04a48f1784d9891dcc66ec2ef2, type: 3}
