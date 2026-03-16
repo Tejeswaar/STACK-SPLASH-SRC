@@ -361,3 +361,67 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# ================================
+# Unity specific ignores
+# ================================
+
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+
+# MemoryCaptures
+MemoryCaptures/
+
+# Asset import pipeline
+Assets/AssetStoreTools*
+
+# Visual Studio generated solution and project files for Unity
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+
+# Unity cache
+sysinfo.txt
+
+# Addressables
+Assets/AddressableAssetsData/*/*.bin*
+
+# Unity Shader Cache
+ShaderCache/
+
+# Crash reports
+crashlytics-build.properties
+
+# Unity package cache
+Library/PackageCache/
+
+# Burst compiler artifacts
+Library/BurstCache/
+
+# IL2CPP cache
+Library/Il2cppBuildCache/
+
+# Android builds
+*.apk
+*.aab
+
+# iOS builds
+*.xcworkspace
+*.xcuserdata
+*.xcodeproj
+
+# Mac builds
+*.app
+
+# Windows builds
+*.exe
+*.pdb
